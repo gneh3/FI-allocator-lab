@@ -1,0 +1,6 @@
+add 1 Ivan Petrov 12.04.2006
+add 2 Anna Ivanova 03.02.2004
+add 3 Oleg Sidorov 29.02.2008
+add 3 Vera Smirnova 01.03.2005
+remove 3
+add 4 Maria Pavlova 01.03.2004

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="c-memory-manager/c-memory-manager.vcxproj" Id="8dd79cba-ea4f-4de1-b595-369115acd255" />
+</Solution>
